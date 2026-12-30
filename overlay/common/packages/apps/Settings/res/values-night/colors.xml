@@ -18,14 +18,14 @@
 
     <color name="homepage_card_dismissal_background">@*android:color/notification_material_background_color</color>
     <color name="contextual_card_background">@*android:color/notification_material_background_color</color>
-    <color name="search_bar_background">@*android:color/notification_material_background_color</color>
+    <color name="search_bar_background">#ff1d2318</color>
 
     <!-- Dialog background color -->
     <color name="dialog_background">@*android:color/notification_material_background_color</color>
 
     <!-- Dialog background color -->
-    <color name="notification_importance_selection_bg">#ff202125</color>
+    <color name="notification_importance_selection_bg">#ff1b2017</color>
 
-    <color name="switchbar_switch_thumb_tint">#ff202125</color>
+    <color name="switchbar_switch_thumb_tint">#ff1b2017</color>
 </resources>
 
