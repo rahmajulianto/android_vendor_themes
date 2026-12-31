@@ -18,10 +18,10 @@
 <resources>
     <style name="Theme.DeviceDefault.QuickSettings" parent="android:Theme.DeviceDefault">
         <!-- QS panel background -->
-        <item name="colorBackgroundFloating">#ff11140e</item>
+        <item name="colorBackgroundFloating">#ff202125</item>
 
         <!-- volume background -->
-        <item name="panelColorBackground">#ff1b2017</item>
+        <item name="panelColorBackground">#ff202125</item>
     </style>
 
 </resources>

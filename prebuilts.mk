@@ -1,7 +1,3 @@
-# Prebuilts packages
+# Clean prebuilts: keep only Calculator (removed CalendarGooglePrebuilt & RetroMusicPlayerPrebuilt bloat)
 PRODUCT_PACKAGES += \
-    SoundPickerPrebuilt \
-    GalleryGoPrebuilt \
-    CalendarGooglePrebuilt \
-    CalculatorGooglePrebuilt \
-    RetroMusicPlayerPrebuilt
+    CalculatorGooglePrebuilt
